@@ -5,6 +5,34 @@ description: Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, K
 
 # Migration to Rust with rust-anything
 
+## In FN8: who approves (read first)
+
+ref: upstream erkamyaman/rust-anything skills/rust-anything/SKILL.md at e38671aff (FloorNo8/rust-anything fork, branch fn8/supervisor-approves)
+
+Stefan, 1 Dec 2026: "la noi nu aproba omul fiecare pas, in sistemul nostru tu ca agent principal
+deti autoritatea asta". In FN8, every place below that says **the user** approves, decides,
+answers, corrects or gives a go-ahead means **the supervisor**: the FN8 main agent that wrote
+your lane brief, holding Stefan's delegated authority. No human is asked during a migration.
+
+- **Approvals come from the lane brief.** The brief names the unit, its end state, what may be
+  enabled, any accepted difference or tolerance, and the next unit. Act on them without waiting.
+- **A decision the brief does not cover** (an end state, a known diff, a tolerance, enabling, a
+  case to change): do not guess and do not wait. Stop that unit, write the question with the
+  evidence (`diff --redact` output, the case, the risk) in your report, and continue the other
+  units the brief approved. The supervisor answers with a new brief.
+- **Loosening flags stay forbidden** (`--accept-known-diffs`, `--accept-smaller-recording`,
+  `--accept-dropped`, `record --allow-dropped`, `--float-tolerance`, `--allow-large-tolerance`,
+  `--ignore-key-order`, `enable --force`) unless the brief names the flag, the scope and the
+  reason in writing. Quote that line of the brief in your report.
+- **`spec approve`** (new apps) is run by the supervisor after reading every case, or by you only
+  when the brief says the supervisor has approved exactly those cases.
+- **Still Stefan's** (never the supervisor's, never yours): deploys, DNS, secrets and credentials,
+  installing into `~/.fn8/bin`, `/Applications` or launchd, and any metered spend.
+- **FN8 rules still apply:** a guard refusal is reported verbatim and never routed around; work
+  in your own worktree; commits carry the `Agent:` trailer; "done" means `gate` passes, quoted.
+- **If the `rust-anything` CLI is missing**, stop and report it to the supervisor; do not install
+  it yourself and do not run `rust-anything setup`.
+
 rust-anything gives you ground truth; you write the Rust. Port one unit at a time, even when the
 goal is the whole app, and call a port done only when `gate` passes.
 
