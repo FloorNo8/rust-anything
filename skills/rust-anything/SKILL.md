@@ -33,8 +33,12 @@ your recommended answer, in your report and stop at that checkpoint.
   installing into `~/.fn8/bin`, `/Applications` or launchd, and any metered spend.
 - **FN8 rules still apply:** a guard refusal is reported verbatim and never routed around; work
   in your own worktree; commits carry the `Agent:` trailer; "done" means `gate` passes, quoted.
-- **If the `rust-anything` CLI is missing**, stop and report it to the supervisor; do not install
-  it yourself and do not run `rust-anything setup`.
+- **The CLI in FN8** (ref: ~/FN8-work/tools/rust-anything-bin/README-FN8.md:1) is built from
+  this repository's FloorNo8 copy and is not on PATH. Call it by its absolute path,
+  `$HOME/FN8-work/tools/rust-anything-bin/rust-anything`, wherever this skill writes
+  `rust-anything`. MCP tools are not registered: use the CLI. If that file is missing, stop and
+  report it to the supervisor; do not install it yourself and do not run `rust-anything setup`
+  (it rewrites the agent configs of five harnesses).
 
 rust-anything gives you ground truth; you write the Rust. Port one unit at a time, even when the
 goal is the whole app, and call a port done only when `gate` passes.
