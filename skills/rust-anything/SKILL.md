@@ -10,9 +10,12 @@ description: Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, K
 ref: upstream erkamyaman/rust-anything skills/rust-anything/SKILL.md at e38671aff (FloorNo8/rust-anything fork, branch fn8/supervisor-approves)
 
 Stefan, 1 Dec 2026: "la noi nu aproba omul fiecare pas, in sistemul nostru tu ca agent principal
-deti autoritatea asta". In FN8, every place below that says **the user** approves, decides,
-answers, corrects or gives a go-ahead means **the supervisor**: the FN8 main agent that wrote
-your lane brief, holding Stefan's delegated authority. No human is asked during a migration.
+deti autoritatea asta". In FN8, every place in this skill and in the files it links
+([whole-app.md](whole-app.md), [new-app.md](new-app.md), [languages/](languages/)) that says
+**the user** approves, decides, answers, grills, corrects or gives a go-ahead means **the
+supervisor**: the FN8 main agent that wrote your lane brief, holding Stefan's delegated
+authority. No human is asked during a migration: put each such question, with the evidence and
+your recommended answer, in your report and stop at that checkpoint.
 
 - **Approvals come from the lane brief.** The brief names the unit, its end state, what may be
   enabled, any accepted difference or tolerance, and the next unit. Act on them without waiting.
