@@ -13,9 +13,14 @@ Stefan, 1 Dec 2026: "la noi nu aproba omul fiecare pas, in sistemul nostru tu ca
 deti autoritatea asta". In FN8, every place in this skill and in the files it links
 ([whole-app.md](whole-app.md), [new-app.md](new-app.md), [languages/](languages/)) that says
 **the user** approves, decides, answers, grills, corrects or gives a go-ahead means **the
-supervisor**: the FN8 main agent that wrote your lane brief, holding Stefan's delegated
-authority. No human is asked during a migration: put each such question, with the evidence and
-your recommended answer, in your report and stop at that checkpoint.
+orchestrator**: the agent that owns the lane's plan and wrote your brief. It holds Stefan's
+delegated authority. In Claude Code the orchestrator is the main session. In an Antigravity
+orchestrator lane it is the planning agent; the executing agent is the builder. Stefan, 1 Dec
+2026: "cazurile le aproba orchestratorul". The agent that writes the code never approves its own
+cases, diffs or tolerances. No human is asked during a migration. Put each such question, with
+the evidence and your recommended answer, in your report and stop at that checkpoint. The same
+rules hold in every harness that loads this skill: Claude Code, Antigravity, Codex, OpenCode,
+Cursor and Muse.
 
 - **Approvals come from the lane brief.** The brief names the unit, its end state, what may be
   enabled, any accepted difference or tolerance, and the next unit. Act on them without waiting.
