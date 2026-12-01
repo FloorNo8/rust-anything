@@ -27,23 +27,28 @@ Cursor and Muse.
 - **A decision the brief does not cover** (an end state, a known diff, a tolerance, enabling, a
   case to change): do not guess and do not wait. Stop that unit, write the question with the
   evidence (`diff --redact` output, the case, the risk) in your report, and continue the other
-  units the brief approved. The supervisor answers with a new brief.
+  units the brief approved. The orchestrator answers with a new brief.
 - **Loosening flags stay forbidden** (`--accept-known-diffs`, `--accept-smaller-recording`,
   `--accept-dropped`, `record --allow-dropped`, `--float-tolerance`, `--allow-large-tolerance`,
   `--ignore-key-order`, `enable --force`) unless the brief names the flag, the scope and the
   reason in writing. Quote that line of the brief in your report.
-- **`spec approve`** (new apps) is run by the supervisor after reading every case, or by you only
-  when the brief says the supervisor has approved exactly those cases.
-- **Still Stefan's** (never the supervisor's, never yours): deploys, DNS, secrets and credentials,
+- **`spec approve`** (new apps) is run by the orchestrator after reading every case. As the
+  builder you write the cases and list them for approval: arguments, input, expected output and
+  exit code. You run `spec approve` yourself only when the brief says the orchestrator approved
+  exactly those cases.
+- **Still Stefan's** (never the orchestrator's, never yours): deploys, DNS, secrets and credentials,
   installing into `~/.fn8/bin`, `/Applications` or launchd, and any metered spend.
 - **FN8 rules still apply:** a guard refusal is reported verbatim and never routed around; work
   in your own worktree; commits carry the `Agent:` trailer; "done" means `gate` passes, quoted.
 - **The CLI in FN8** (ref: ~/FN8-work/tools/rust-anything-bin/README-FN8.md:1) is built from
   this repository's FloorNo8 copy and is not on PATH. Call it by its absolute path,
   `$HOME/FN8-work/tools/rust-anything-bin/rust-anything`, wherever this skill writes
-  `rust-anything`. MCP tools are not registered: use the CLI. If that file is missing, stop and
-  report it to the supervisor; do not install it yourself and do not run `rust-anything setup`
-  (it rewrites the agent configs of five harnesses).
+  `rust-anything`. The path is the same in every harness. MCP tools are not registered, so use
+  the CLI. If that file is missing, stop and report it to the orchestrator. Do not install it
+  yourself, and do not run `rust-anything setup`: it rewrites the agent configs of five harnesses.
+  This skill reaches every harness through a link to this fork's `skills/rust-anything`. The link
+  is `~/.agents/skills/rust-anything`; Codex, OpenCode, Cursor and Antigravity point to it.
+  Claude Code links `~/.claude/skills/rust-anything` to the same folder.
 
 rust-anything gives you ground truth; you write the Rust. Port one unit at a time, even when the
 goal is the whole app, and call a port done only when `gate` passes.
